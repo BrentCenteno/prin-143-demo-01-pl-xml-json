@@ -1,0 +1,8 @@
+<?xml version="1.0" ?>
+<retail>
+	<expiration>15days</expiration>
+	<flavor>classic</flavor>
+	<name>gardania</name>
+	<price>85</price>
+	<product>bread</product>
+</retail>

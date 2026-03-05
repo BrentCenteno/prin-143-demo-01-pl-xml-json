@@ -1,5 +1,11 @@
 from models.student import Student
 from models.subject import Subject
+from models.retail import Retail
+from models.record import Record
+from models.movie import Movie
+from models.banking import Banking
+from models.government import Government
+
 from utilities.utilities import write_to_json, write_to_xml
 
 subject = Subject(code = "PRIN143", students=[
@@ -43,8 +49,36 @@ subject = Subject(code = "PRIN143", students=[
     , Student(lastName="VALE", firstName="JAZREL", address="City of Malolos, Bulacan", reason="Basic lang daw ang IT.", expectation="Gumawa ng bagay na mapapadali ang buhay.")
     , Student(lastName="VILLANUEVA", firstName="NICHO SEBASTIAN", address="Apalit, Pampanga", reason="Ayaw mag medicine related course.", expectation="Too many to mention.")
 ])
-
 fileName = subject.__class__.__name__.lower()
+#write_to_xml(subject.as_xml(), fileName)
+#write_to_json(subject.as_json(), fileName)
 
-write_to_xml(subject.as_xml(), fileName)
-write_to_json(subject.as_json(), fileName)
+retail = Retail(product = "bread", name = "gardania", price = 85, flavor = "classic", expiration = "15days")
+fileName = retail.__class__.__name__.lower()
+
+write_to_xml(retail.as_xml(), fileName)
+write_to_json(retail.as_json(), fileName)
+
+record = Record(name = "Brent M. Centeno", studentnumber = "2024-34123", address = "Iba, Hagonoy, Bulacan", course = "BSIT", number = "09953776645")
+fileName = record.__class__.__name__.lower()
+
+write_to_xml(record.as_xml(), fileName)
+write_to_json(record.as_json(), fileName)
+
+movie = Movie(title = "Harry potter and the order of the phoenix", genre = "Fantasy", date = "2007", protagonist = "Harry Potter", antagonist = "Dolores Umbridge")
+fileName = movie.__class__.__name__.lower()
+
+write_to_xml(movie.as_xml(), fileName)
+write_to_json(movie.as_json(), fileName)
+
+banking = Banking(number = "101010", name = "Norab", password = 2020, balance = "10,000", date = "1-10-26")
+fileName = banking.__class__.__name__.lower()
+
+write_to_xml(banking.as_xml(), fileName)
+write_to_json(banking.as_json(), fileName)
+
+government = Government(name = "Brent M. Centeno", expiration = "5 years", birth = "10-23-2005", nationality = "Filipino", number = "1010")
+fileName = government.__class__.__name__.lower()
+
+write_to_xml(government.as_xml(), fileName)
+write_to_json(government.as_json(), fileName)

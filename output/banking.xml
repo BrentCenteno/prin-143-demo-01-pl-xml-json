@@ -1,0 +1,8 @@
+<?xml version="1.0" ?>
+<banking>
+	<balance>10,000</balance>
+	<date>1-10-26</date>
+	<name>Norab</name>
+	<number>101010</number>
+	<password>2020</password>
+</banking>
